@@ -59,14 +59,21 @@ $ AboutMe.txt
 ![R](https://img.shields.io/badge/R-00802B?style=for-the-badge&logo=r&logoColor=ffffff)
 ![SQL](https://img.shields.io/badge/SQL-00802B?style=for-the-badge&logo=postgresql&logoColor=ffffff)
 ![Bash](https://img.shields.io/badge/Bash-00802B?style=for-the-badge&logo=gnubash&logoColor=ffffff)
+![Lua](https://img.shields.io/badge/Lua-00802B?style=for-the-badge&logo=lua&logoColor=ffffff)
+![Dart](https://img.shields.io/badge/Dart-00802B?style=for-the-badge&logo=dart&logoColor=ffffff)
 
 **Frameworks & Tools**
 
 ![Node.js](https://img.shields.io/badge/Node.js-1A1A2E?style=for-the-badge&logo=nodedotjs&logoColor=00FF41)
 ![React](https://img.shields.io/badge/React-1A1A2E?style=for-the-badge&logo=react&logoColor=00FF41)
+![Next.js](https://img.shields.io/badge/Next.js-1A1A2E?style=for-the-badge&logo=nextdotjs&logoColor=00FF41)
+![FastAPI](https://img.shields.io/badge/FastAPI-1A1A2E?style=for-the-badge&logo=fastapi&logoColor=00FF41)
+![Flutter](https://img.shields.io/badge/Flutter-1A1A2E?style=for-the-badge&logo=flutter&logoColor=00FF41)
 ![HTML](https://img.shields.io/badge/HTML-1A1A2E?style=for-the-badge&logo=html5&logoColor=00FF41)
 ![CSS](https://img.shields.io/badge/CSS-1A1A2E?style=for-the-badge&logo=css3&logoColor=00FF41)
 ![Excel](https://img.shields.io/badge/Excel-1A1A2E?style=for-the-badge&logo=microsoftexcel&logoColor=00FF41)
+![Power BI](https://img.shields.io/badge/Power_BI-1A1A2E?style=for-the-badge&logo=powerbi&logoColor=00FF41)
+![Tableau](https://img.shields.io/badge/Tableau-1A1A2E?style=for-the-badge&logo=tableau&logoColor=00FF41)
 ![Git](https://img.shields.io/badge/Git-1A1A2E?style=for-the-badge&logo=git&logoColor=00FF41)
 ![Linux](https://img.shields.io/badge/Linux-1A1A2E?style=for-the-badge&logo=linux&logoColor=00FF41)
 
@@ -75,6 +82,7 @@ $ AboutMe.txt
 ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00FF41)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00FF41)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=00FF41)
+![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=00FF41)
 
 **Cloud & Infrastructure**
 
@@ -90,6 +98,7 @@ $ AboutMe.txt
 ┌─────────────────────────────────────────────────────┐
 │  📧  siddiquisarim888@gmail.com                     │
 │  💼  www.linkedin.com/in/sarimsidd/                 │
+│  🌐  sarimsiddiqui.org                              │
 └─────────────────────────────────────────────────────┘
 ```
 
